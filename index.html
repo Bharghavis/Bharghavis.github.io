@@ -4,7 +4,8 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <title>Bharghavi Suresh Babu | Digital Design Engineer</title>
 
@@ -13,305 +14,300 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            scroll-behavior: smooth;
         }
 
         body {
             background: #101827;
-            color: #ffffff;
+            color: white;
             font-family: Arial, sans-serif;
             line-height: 1.7;
         }
 
-        /* Navigation */
-        nav {
+        .container {
+            display: grid;
+            grid-template-columns: 35% 65%;
+            min-height: 100vh;
+        }
+
+        /* LEFT SIDE */
+
+        .sidebar {
             background: #1e293b;
-            padding: 18px 8%;
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            flex-wrap: wrap;
-            position: sticky;
-            top: 0;
-            z-index: 100;
+            padding: 50px 35px;
+            border-right: 1px solid #334155;
         }
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            font-size: 15px;
-            transition: 0.3s;
-        }
-
-        nav a:hover {
+        .sidebar h1 {
             color: #38bdf8;
+            font-size: 32px;
+            line-height: 1.3;
+            margin-bottom: 8px;
         }
 
-        /* Hero Section */
-        header {
-            text-align: center;
-            padding: 100px 20px 80px;
-        }
-
-        header h1 {
-            color: #38bdf8;
-            font-size: 42px;
-            margin-bottom: 10px;
-        }
-
-        header h2 {
-            font-size: 24px;
+        .sidebar h2 {
+            font-size: 20px;
             color: #cbd5e1;
             margin-bottom: 20px;
         }
 
-        header p {
+        .sidebar p {
             color: #cbd5e1;
-            max-width: 650px;
-            margin: auto;
+            font-size: 14px;
+            margin-bottom: 15px;
         }
 
-        /* General Sections */
-        section {
-            padding: 55px 20px;
-            max-width: 900px;
-            margin: auto;
+        .details {
+            margin-top: 35px;
         }
 
-        section h2 {
+        .details h3 {
             color: #38bdf8;
-            text-align: center;
-            font-size: 30px;
-            margin-bottom: 30px;
+            font-size: 16px;
+            margin-bottom: 5px;
         }
 
-        /* Project / Content Cards */
-        .project {
-            background: #1e293b;
-            padding: 25px;
-            margin: 20px auto;
-            border-radius: 12px;
-            border: 1px solid #334155;
-            transition: transform 0.3s, border-color 0.3s;
-        }
-
-        .project:hover {
-            transform: translateY(-5px);
-            border-color: #38bdf8;
-        }
-
-        .project h3 {
-            color: #38bdf8;
-            margin-bottom: 10px;
-        }
-
-        .project p {
-            color: #cbd5e1;
+        .details p {
             margin-bottom: 8px;
         }
 
-        .project ul {
-            padding-left: 22px;
-            color: #cbd5e1;
+        .date {
+            color: #94a3b8 !important;
+            font-size: 13px !important;
         }
 
-        .project li {
+        .details-item {
+            margin-bottom: 25px;
+        }
+
+        /* RIGHT SIDE */
+
+        .main-content {
+            padding: 55px 45px;
+        }
+
+        .main-content > h2 {
+            color: #38bdf8;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .project-category {
+            margin-bottom: 45px;
+        }
+
+        .project-category h2 {
+            color: #38bdf8;
+            font-size: 24px;
+            border-bottom: 2px solid #334155;
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+        }
+
+        .project-card {
+            background: #1e293b;
+            padding: 25px;
+            margin-bottom: 18px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-4px);
+            border-color: #38bdf8;
+        }
+
+        .project-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .project-card p {
+            color: #cbd5e1;
+            font-size: 14px;
             margin-bottom: 12px;
         }
 
-        strong {
-            color: #ffffff;
-        }
-
-        a {
+        .project-card a {
             color: #38bdf8;
+            text-decoration: none;
         }
 
-        /* Footer */
-        footer {
-            background: #1e293b;
-            text-align: center;
-            padding: 25px;
-            color: #94a3b8;
-            margin-top: 40px;
-        }
+        /* MOBILE */
 
-        /* Responsive Design */
-        @media (max-width: 600px) {
-            header {
-                padding: 70px 20px;
+        @media (max-width: 850px) {
+            .container {
+                grid-template-columns: 1fr;
             }
 
-            header h1 {
-                font-size: 30px;
+            .sidebar {
+                border-right: none;
+                border-bottom: 1px solid #334155;
             }
 
-            header h2 {
-                font-size: 20px;
-            }
-
-            section h2 {
-                font-size: 25px;
-            }
-
-            nav {
-                gap: 15px;
-            }
-
-            .project {
-                padding: 20px;
+            .main-content {
+                padding: 35px 25px;
             }
         }
+
     </style>
 </head>
 
 <body>
 
-    <!-- NAVIGATION -->
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#education">Education</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-    </nav>
+<div class="container">
 
-    <!-- HOME SECTION -->
-    <header id="home">
+    <!-- LEFT SIDE -->
+
+    <aside class="sidebar">
+
         <h1>Bharghavi Suresh Babu</h1>
 
         <h2>Digital Design Engineer</h2>
 
         <p>
-            Welcome to my engineering portfolio.
-            I am passionate about digital design, electronics,
-            computer engineering and hardware development.
-            Explore my academic background, professional experience
-            and technical projects.
+            Electronics and Computer Engineering graduate
+            passionate about digital design, RTL development,
+            computer architecture and hardware verification.
         </p>
-    </header>
 
-    <!-- EDUCATION SECTION -->
-    <section id="education">
+        <div class="details">
 
-        <h2>Education</h2>
+            <div class="details-item">
 
-        <div class="project">
-            <h3>University College Dublin</h3>
+                <h3>University College Dublin</h3>
 
-            <p>
-                <strong>
-                    Master of Engineering Science in Electronics
-                    and Computer Engineering
-                </strong>
-            </p>
+                <p>
+                    Master of Engineering Science in
+                    Electronics and Computer Engineering
+                </p>
 
-            <p>Dublin, Ireland | September 2024 – September 2025</p>
+                <p class="date">
+                    Dublin, Ireland | September 2024 – September 2025
+                </p>
 
-            <p>
-                <strong>Thesis:</strong>
-                Performance Limits for DTC-Assisted CP-PLLs
-            </p>
-        </div>
+                <p>
+                    <strong>Thesis:</strong>
+                    Performance Limits for DTC-Assisted CP-PLLs
+                </p>
 
-        <div class="project">
-            <h3>Visvesvaraya Technological University</h3>
+            </div>
 
-            <p>
-                <strong>
-                    Bachelor of Engineering in Electronics
-                    and Communication
-                </strong>
-            </p>
+            <div class="details-item">
 
-            <p>Bangalore, India | August 2019 – June 2023</p>
-        </div>
+                <h3>Visvesvaraya Technological University</h3>
 
-    </section>
+                <p>
+                    Bachelor of Engineering in
+                    Electronics and Communication
+                </p>
 
-    <!-- EXPERIENCE SECTION -->
-    <section id="experience">
+                <p class="date">
+                    Bangalore, India | August 2019 – June 2023
+                </p>
 
-        <h2>Professional Experience</h2>
+            </div>
 
-        <div class="project">
+            <div class="details-item">
 
-            <h3>Siemens Technology and Services Private Limited</h3>
+                <h3>Siemens Technology and Services Private Limited</h3>
 
-            <p><strong>Technical Intern</strong></p>
+                <p><strong>Technical Intern</strong></p>
 
-            <p>Bangalore, India | October 2023 – February 2024</p>
+                <p class="date">
+                    Bangalore, India | October 2023 – February 2024
+                </p>
 
-            <ul>
-                <li>
-                    Refactored C# ASP.NET Core applications, resolved
-                    software defects and worked with PostgreSQL,
-                    Postman and Swagger for application development
-                    and testing.
-                </li>
+                <p>
+                    Refactored C# ASP.NET Core applications,
+                    resolved software defects and worked with
+                    PostgreSQL, Postman and Swagger.
+                </p>
 
-                <li>
-                    Developed a GPS Tracking Proof of Concept using C#,
-                    subsequently migrated to Java, implementing
-                    GPS-to-Cartesian coordinate conversion for a
-                    location intelligence product.
-                </li>
+                <p>
+                    Developed a GPS Tracking Proof of Concept
+                    using C# and Java.
+                </p>
 
-                <li>
-                    Contributed to Agile development sprints using
-                    Azure DevOps, delivering assigned features,
-                    user stories and development tasks.
-                </li>
+                <p>
+                    Worked with Azure DevOps, Keycloak,
+                    Node.js and Node-RED.
+                </p>
 
-                <li>
-                    Performed OWASP security analysis, updated
-                    Keycloak configurations and implemented
-                    authentication and authorisation workflows
-                    using Node.js and Node-RED.
-                </li>
-            </ul>
+            </div>
 
         </div>
 
-    </section>
+    </aside>
 
-    <!-- PROJECTS SECTION -->
-    <section id="projects">
 
-        <h2>My Projects</h2>
+    <!-- RIGHT SIDE -->
 
-        <div class="project">
-            <h3>Project 1 - Digital System Design</h3>
+    <main class="main-content">
 
-            <p>
-                Add a description of your digital system design
-                project, including the technologies, tools and
-                design methodologies used.
-            </p>
+        <h2>Projects</h2>
 
-            <a href="#" target="_blank">View Project</a>
-        </div>
+        <section class="project-category">
 
-        <div class="project">
-            <h3>Project 2 - FPGA Development</h3>
+            <h2>RTL Projects</h2>
 
-            <p>
-                Add details about your FPGA development project,
-                including hardware description languages,
-                implementation and verification.
-            </p>
+            <div class="project-card">
 
-            <a href="#" target="_blank">View Project</a>
-        </div>
+                <h3>Project 1 - RTL Design</h3>
 
-    </section>
+                <p>
+                    Add your RTL design project description here.
+                </p>
 
-    <!-- FOOTER -->
-    <footer>
-        <p>
-            &copy; 2026 Bharghavi Suresh Babu.
-            All Rights Reserved.
-        </p>
-    </footer>
+                <a href="#">View Project →</a>
+
+            </div>
+
+        </section>
+
+
+        <section class="project-category">
+
+            <h2>Computer Architecture Projects</h2>
+
+            <div class="project-card">
+
+                <h3>Project 1 - Computer Architecture</h3>
+
+                <p>
+                    Add your computer architecture project
+                    description here.
+                </p>
+
+                <a href="#">View Project →</a>
+
+            </div>
+
+        </section>
+
+
+        <section class="project-category">
+
+            <h2>Design Verification Projects</h2>
+
+            <div class="project-card">
+
+                <h3>Project 1 - Design Verification</h3>
+
+                <p>
+                    Add your design verification project
+                    description here.
+                </p>
+
+                <a href="#">View Project →</a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
 
 </body>
 </html>
+
