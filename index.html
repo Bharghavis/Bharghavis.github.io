@@ -4,12 +4,12 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Bharghavi Suresh Babu | Digital Design Engineer</title>
 
     <style>
+
         * {
             margin: 0;
             padding: 0;
@@ -25,7 +25,7 @@
 
         .container {
             display: grid;
-            grid-template-columns: 35% 65%;
+            grid-template-columns: 40% 60%;
             min-height: 100vh;
         }
 
@@ -33,50 +33,74 @@
 
         .sidebar {
             background: #1e293b;
-            padding: 50px 35px;
+            padding: 45px 30px;
             border-right: 1px solid #334155;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow-y: auto;
         }
 
         .sidebar h1 {
             color: #38bdf8;
-            font-size: 32px;
+            font-size: 30px;
             line-height: 1.3;
             margin-bottom: 8px;
         }
 
-        .sidebar h2 {
-            font-size: 20px;
+        .sidebar > h2 {
+            font-size: 18px;
             color: #cbd5e1;
-            margin-bottom: 20px;
+            margin-bottom: 35px;
         }
 
-        .sidebar p {
-            color: #cbd5e1;
-            font-size: 14px;
+        /* EDUCATION AND EXPERIENCE */
+
+        .details {
+            margin-top: 20px;
+        }
+
+        .details-heading {
+            color: #38bdf8;
+            font-size: 24px;
             margin-bottom: 15px;
         }
 
-        .details {
-            margin-top: 35px;
-        }
-
-        .details h3 {
-            color: #38bdf8;
-            font-size: 16px;
-            margin-bottom: 5px;
-        }
-
-        .details p {
-            margin-bottom: 8px;
-        }
-
-        .date {
-            color: #94a3b8 !important;
-            font-size: 13px !important;
-        }
-
         .details-item {
+            background: #dff4ff;
+            color: #102a43;
+            padding: 22px;
             margin-bottom: 25px;
+            border-radius: 12px;
+            border: 1px solid #bae6fd;
+            transition: 0.3s;
+        }
+
+        .details-item:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(56, 189, 248, 0.15);
+        }
+
+        .details-item h3 {
+            color: #075985;
+            font-size: 17px;
+            line-height: 1.4;
+            margin-bottom: 10px;
+        }
+
+        .details-item p {
+            color: #334e68;
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+
+        .details-item .date {
+            color: #64748b;
+            font-size: 12px;
+        }
+
+        .details-item strong {
+            color: #075985;
         }
 
         /* RIGHT SIDE */
@@ -85,78 +109,67 @@
             padding: 55px 45px;
         }
 
-        .main-content > h2 {
-            color: #38bdf8;
-            font-size: 32px;
-            margin-bottom: 35px;
-        }
-
         .project-category {
-            margin-bottom: 45px;
+            margin-bottom: 55px;
         }
 
         .project-category h2 {
             color: #38bdf8;
-            font-size: 24px;
+            font-size: 26px;
             border-bottom: 2px solid #334155;
             padding-bottom: 12px;
             margin-bottom: 20px;
         }
 
-        .project-card {
-            background: #1e293b;
-            padding: 25px;
-            margin-bottom: 18px;
-            border-radius: 12px;
-            border: 1px solid #334155;
-            transition: 0.3s;
-        }
+        /* PROJECT PLACEHOLDERS */
 
-        .project-card:hover {
-            transform: translateY(-4px);
-            border-color: #38bdf8;
-        }
-
-        .project-card h3 {
-            margin-bottom: 10px;
-        }
-
-        .project-card p {
+        .project-placeholder {
+            padding: 20px 0;
             color: #cbd5e1;
-            font-size: 14px;
-            margin-bottom: 12px;
+            font-size: 15px;
         }
 
-        .project-card a {
-            color: #38bdf8;
-            text-decoration: none;
-        }
-
-        /* MOBILE */
+        /* MOBILE RESPONSIVENESS */
 
         @media (max-width: 850px) {
+
             .container {
                 grid-template-columns: 1fr;
             }
 
             .sidebar {
+                position: relative;
+                height: auto;
                 border-right: none;
                 border-bottom: 1px solid #334155;
+                padding: 35px 25px;
             }
 
             .main-content {
                 padding: 35px 25px;
             }
+
+            .sidebar h1 {
+                font-size: 27px;
+            }
+
+            .project-category h2 {
+                font-size: 23px;
+            }
+
         }
 
     </style>
+
 </head>
 
 <body>
 
 <div class="container">
 
-    <!-- LEFT SIDE -->
+    <!-- ================================= -->
+    <!-- LEFT SIDE: EDUCATION & EXPERIENCE -->
+    <!-- ================================= -->
 
     <aside class="sidebar">
 
@@ -165,7 +178,11 @@
         <h2>Digital Design Engineer</h2>
 
 
+        <!-- EDUCATION -->
+
         <div class="details">
+
+            <h2 class="details-heading">Education</h2>
 
             <div class="details-item">
 
@@ -177,7 +194,8 @@
                 </p>
 
                 <p class="date">
-                    Dublin, Ireland | September 2024 – September 2025
+                    Dublin, Ireland |
+                    September 2024 – September 2025
                 </p>
 
                 <p>
@@ -186,6 +204,7 @@
                 </p>
 
             </div>
+
 
             <div class="details-item">
 
@@ -197,27 +216,45 @@
                 </p>
 
                 <p class="date">
-                    Bangalore, India | August 2019 – June 2023
+                    Bangalore, India |
+                    August 2019 – June 2023
                 </p>
 
             </div>
 
+
+            <!-- EXPERIENCE -->
+
+            <h2 class="details-heading">Experience</h2>
+
             <div class="details-item">
 
-                <h3>Siemens Technology and Services Private Limited</h3>
+                <h3>
+                    Siemens Technology and Services
+                    Private Limited
+                </h3>
 
-                <p><strong>Technical Intern</strong></p>
+                <p>
+                    <strong>Technical Intern</strong>
+                </p>
 
                 <p class="date">
-                    Bangalore, India | October 2023 – February 2024
+                    Bangalore, India |
+                    October 2023 – February 2024
                 </p>
 
                 <p>
                     Refactored C# ASP.NET Core applications,
                     resolved software defects and worked with
                     PostgreSQL, Postman and Swagger.
+                </p>
+
+                <p>
                     Developed a GPS Tracking Proof of Concept
                     using C# and Java.
+                </p>
+
+                <p>
                     Worked with Azure DevOps, Keycloak,
                     Node.js and Node-RED.
                 </p>
@@ -229,58 +266,56 @@
     </aside>
 
 
-    <!-- RIGHT SIDE -->
+    <!-- ================================= -->
+    <!-- RIGHT SIDE: PROJECT HEADINGS      -->
+    <!-- ================================= -->
 
-<main class="main-content">
-
-    <section class="project-category">
-        <h2>RTL Projects</h2>
-
-        <div class="project-card">
-            <h3>Project 1 - RTL Design</h3>
-
-            <p>
-                Add your RTL design project description here.
-            </p>
-
-            <a href="#">View Project →</a>
-        </div>
-    </section>
+    <main class="main-content">
 
 
-    <section class="project-category">
-        <h2>Design Verification Projects</h2>
+        <!-- RTL PROJECTS -->
 
-        <div class="project-card">
-            <h3>Project 1 - Design Verification</h3>
+        <section class="project-category">
 
-            <p>
-                Add your design verification project description here.
-            </p>
+            <h2>RTL Projects</h2>
 
-            <a href="#">View Project →</a>
-        </div>
-    </section>
+            <div class="project-placeholder">
+                Add your RTL design projects here.
+            </div>
+
+        </section>
 
 
-    <section class="project-category">
-        <h2>Computer Organization Projects</h2>
+        <!-- DESIGN VERIFICATION -->
 
-        <div class="project-card">
-            <h3>Project 1 - Computer Organization</h3>
+        <section class="project-category">
 
-            <p>
-                Add your computer organization project description here.
-            </p>
+            <h2>Design Verification Projects</h2>
 
-            <a href="#">View Project →</a>
-        </div>
-    </section>
+            <div class="project-placeholder">
+                Add your design verification projects here.
+            </div>
 
-</main>
+        </section>
+
+
+        <!-- COMPUTER ORGANIZATION -->
+
+        <section class="project-category">
+
+            <h2>Computer Organization Projects</h2>
+
+            <div class="project-placeholder">
+                Add your computer organization projects here.
+            </div>
+
+        </section>
+
+
+    </main>
 
 </div>
 
 </body>
-</html>
 
+</html>
