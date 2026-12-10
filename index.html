@@ -16,12 +16,18 @@
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             background: #101827;
             color: white;
             font-family: Arial, sans-serif;
-            line-height: 1.7;
+            line-height: 1.6;
         }
+
+        /* MAIN LAYOUT */
 
         .container {
             display: grid;
@@ -33,84 +39,93 @@
 
         .sidebar {
             background: #1e293b;
-            padding: 45px 30px;
+            padding: 25px 30px;
             border-right: 1px solid #334155;
+
+            height: 100vh;
             position: sticky;
             top: 0;
-            height: 100vh;
-            overflow-y: auto;
+            overflow: hidden;
         }
 
         .sidebar h1 {
             color: #38bdf8;
-            font-size: 30px;
+            font-size: 27px;
             line-height: 1.3;
-            margin-bottom: 8px;
+            margin-bottom: 5px;
         }
 
         .sidebar > h2 {
-            font-size: 18px;
+            font-size: 16px;
             color: #cbd5e1;
-            margin-bottom: 35px;
+            margin-bottom: 20px;
         }
 
         /* EDUCATION AND EXPERIENCE */
 
         .details {
-            margin-top: 20px;
+            margin-top: 10px;
         }
 
         .details-heading {
             color: #38bdf8;
-            font-size: 24px;
-            margin-bottom: 15px;
+            font-size: 21px;
+            margin-bottom: 10px;
         }
 
         .details-item {
             background: #dff4ff;
             color: #102a43;
-            padding: 22px;
-            margin-bottom: 25px;
-            border-radius: 12px;
+            padding: 14px 18px;
+            margin-bottom: 18px;
+            border-radius: 10px;
             border: 1px solid #bae6fd;
             transition: 0.3s;
         }
 
         .details-item:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 8px 20px rgba(56, 189, 248, 0.15);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(56, 189, 248, 0.15);
         }
 
         .details-item h3 {
             color: #075985;
-            font-size: 17px;
+            font-size: 15px;
             line-height: 1.4;
-            margin-bottom: 10px;
+            margin-bottom: 5px;
         }
 
         .details-item p {
             color: #334e68;
-            font-size: 13px;
-            margin-bottom: 10px;
+            font-size: 12px;
+            line-height: 1.45;
+            margin-bottom: 6px;
         }
 
         .details-item .date {
             color: #64748b;
-            font-size: 12px;
+            font-size: 11px;
         }
 
         .details-item strong {
             color: #075985;
         }
 
+        .details-item hr {
+            border: none;
+            border-top: 1px solid #bae6fd;
+            margin: 12px 0;
+        }
+
         /* RIGHT SIDE */
 
         .main-content {
-            padding: 55px 45px;
+            padding: 50px 45px;
         }
 
         .project-category {
             margin-bottom: 55px;
+            scroll-margin-top: 30px;
         }
 
         .project-category h2 {
@@ -121,12 +136,10 @@
             margin-bottom: 20px;
         }
 
-        /* PROJECT PLACEHOLDERS */
-
         .project-placeholder {
-            padding: 20px 0;
             color: #cbd5e1;
-            font-size: 15px;
+            font-size: 14px;
+            padding: 10px 0;
         }
 
         /* MOBILE RESPONSIVENESS */
@@ -140,9 +153,10 @@
             .sidebar {
                 position: relative;
                 height: auto;
+                overflow: visible;
                 border-right: none;
                 border-bottom: 1px solid #334155;
-                padding: 35px 25px;
+                padding: 30px 25px;
             }
 
             .main-content {
@@ -150,11 +164,11 @@
             }
 
             .sidebar h1 {
-                font-size: 27px;
+                font-size: 26px;
             }
 
             .project-category h2 {
-                font-size: 23px;
+                font-size: 22px;
             }
 
         }
@@ -167,9 +181,9 @@
 
 <div class="container">
 
-    <!-- ================================= -->
-    <!-- LEFT SIDE: EDUCATION & EXPERIENCE -->
-    <!-- ================================= -->
+    <!-- =================================== -->
+    <!-- LEFT SIDE: EDUCATION AND EXPERIENCE -->
+    <!-- =================================== -->
 
     <aside class="sidebar">
 
@@ -181,48 +195,54 @@
         <!-- EDUCATION -->
 
         <div class="details">
-<h2 class="details-heading">Education</h2>
 
-<div class="details-item">
+            <h2 class="details-heading">Education</h2>
 
-    <h3>University College Dublin</h3>
+            <!-- ONE CARD FOR BOTH UNIVERSITIES -->
 
-    <p>
-        Master of Engineering Science in
-        Electronics and Computer Engineering
-    </p>
+            <div class="details-item">
 
-    <p class="date">
-        Dublin, Ireland |
-        September 2024 – September 2025
-    </p>
+                <h3>University College Dublin</h3>
 
-    <p>
-        <strong>Thesis:</strong>
-        Performance Limits for DTC-Assisted CP-PLLs
-    </p>
+                <p>
+                    Master of Engineering Science in
+                    Electronics and Computer Engineering
+                </p>
 
-    <hr>
+                <p class="date">
+                    Dublin, Ireland |
+                    September 2024 – September 2025
+                </p>
 
-    <h3 style="margin-top: 20px;">
-        Visvesvaraya Technological University
-    </h3>
+                <p>
+                    <strong>Thesis:</strong>
+                    Performance Limits for DTC-Assisted CP-PLLs
+                </p>
 
-    <p>
-        Bachelor of Engineering in
-        Electronics and Communication
-    </p>
+                <hr>
 
-    <p class="date">
-        Bangalore, India |
-        August 2019 – June 2023
-    </p>
+                <h3>
+                    Visvesvaraya Technological University
+                </h3>
 
-</div>
+                <p>
+                    Bachelor of Engineering in
+                    Electronics and Communication
+                </p>
+
+                <p class="date">
+                    Bangalore, India |
+                    August 2019 – June 2023
+                </p>
+
+            </div>
+
 
             <!-- EXPERIENCE -->
 
             <h2 class="details-heading">Experience</h2>
+
+            <!-- ONE EXPERIENCE CARD -->
 
             <div class="details-item">
 
@@ -263,16 +283,16 @@
     </aside>
 
 
-    <!-- ================================= -->
-    <!-- RIGHT SIDE: PROJECT HEADINGS      -->
-    <!-- ================================= -->
+    <!-- =================================== -->
+    <!-- RIGHT SIDE: PROJECT HEADINGS       -->
+    <!-- =================================== -->
 
     <main class="main-content">
 
 
         <!-- RTL PROJECTS -->
 
-        <section class="project-category">
+        <section class="project-category" id="rtl">
 
             <h2>RTL Projects</h2>
 
@@ -283,9 +303,9 @@
         </section>
 
 
-        <!-- DESIGN VERIFICATION -->
+        <!-- DESIGN VERIFICATION PROJECTS -->
 
-        <section class="project-category">
+        <section class="project-category" id="verification">
 
             <h2>Design Verification Projects</h2>
 
@@ -296,9 +316,9 @@
         </section>
 
 
-        <!-- COMPUTER ORGANIZATION -->
+        <!-- COMPUTER ORGANIZATION PROJECTS -->
 
-        <section class="project-category">
+        <section class="project-category" id="computer">
 
             <h2>Computer Organization Projects</h2>
 
@@ -316,3 +336,4 @@
 </body>
 
 </html>
+
