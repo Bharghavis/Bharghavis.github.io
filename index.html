@@ -9,7 +9,6 @@
     <title>Bharghavi Suresh Babu | Digital Design Engineer</title>
 
     <style>
-
         * {
             margin: 0;
             padding: 0;
@@ -27,57 +26,51 @@
             line-height: 1.6;
         }
 
-        /* MAIN LAYOUT */
-
         .container {
-            display: grid;
-            grid-template-columns: 40% 60%;
-            min-height: 100vh;
+            max-width: 1400px;
+            margin: auto;
+            padding: 40px;
         }
 
-        /* LEFT SIDE */
+        /* HEADER */
 
-        .sidebar {
-            background: #1e293b;
-            padding: 25px 30px;
-            border-right: 1px solid #334155;
-
-            height: 100vh;
-            position: sticky;
-            top: 0;
-            overflow: hidden;
-        }
-
-        .sidebar h1 {
+        .header h1 {
             color: #38bdf8;
-            font-size: 27px;
-            line-height: 1.3;
-            margin-bottom: 5px;
+            font-size: 30px;
         }
 
-        .sidebar > h2 {
-            font-size: 16px;
+        .header h2 {
             color: #cbd5e1;
-            margin-bottom: 20px;
+            font-size: 17px;
+            margin-bottom: 30px;
         }
 
         /* EDUCATION AND EXPERIENCE */
 
         .details {
-            margin-top: 10px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-bottom: 45px;
+        }
+
+        .details-section {
+            background: #1e293b;
+            padding: 25px;
+            border: 1px solid #334155;
+            border-radius: 12px;
         }
 
         .details-heading {
             color: #38bdf8;
-            font-size: 21px;
-            margin-bottom: 10px;
+            font-size: 23px;
+            margin-bottom: 18px;
         }
 
         .details-item {
             background: #dff4ff;
             color: #102a43;
-            padding: 14px 18px;
-            margin-bottom: 18px;
+            padding: 18px;
             border-radius: 10px;
             border: 1px solid #bae6fd;
             transition: 0.3s;
@@ -90,21 +83,19 @@
 
         .details-item h3 {
             color: #075985;
-            font-size: 15px;
-            line-height: 1.4;
+            font-size: 16px;
             margin-bottom: 5px;
         }
 
         .details-item p {
             color: #334e68;
-            font-size: 12px;
-            line-height: 1.45;
-            margin-bottom: 6px;
+            font-size: 13px;
+            margin-bottom: 8px;
         }
 
         .details-item .date {
             color: #64748b;
-            font-size: 11px;
+            font-size: 12px;
         }
 
         .details-item strong {
@@ -114,26 +105,30 @@
         .details-item hr {
             border: none;
             border-top: 1px solid #bae6fd;
-            margin: 12px 0;
+            margin: 15px 0;
         }
 
-        /* RIGHT SIDE */
+        /* PROJECTS */
 
-        .main-content {
-            padding: 50px 45px;
+        .projects-heading {
+            color: #38bdf8;
+            font-size: 30px;
+            border-bottom: 2px solid #334155;
+            padding-bottom: 12px;
+            margin-bottom: 30px;
         }
 
         .project-category {
-            margin-bottom: 55px;
+            margin-bottom: 40px;
             scroll-margin-top: 30px;
         }
 
         .project-category h2 {
             color: #38bdf8;
-            font-size: 26px;
-            border-bottom: 2px solid #334155;
-            padding-bottom: 12px;
-            margin-bottom: 20px;
+            font-size: 23px;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
         }
 
         .project-placeholder {
@@ -147,58 +142,46 @@
         @media (max-width: 850px) {
 
             .container {
+                padding: 25px;
+            }
+
+            .details {
                 grid-template-columns: 1fr;
             }
 
-            .sidebar {
-                position: relative;
-                height: auto;
-                overflow: visible;
-                border-right: none;
-                border-bottom: 1px solid #334155;
-                padding: 30px 25px;
-            }
-
-            .main-content {
-                padding: 35px 25px;
-            }
-
-            .sidebar h1 {
+            .header h1 {
                 font-size: 26px;
             }
 
-            .project-category h2 {
-                font-size: 22px;
+            .projects-heading {
+                font-size: 26px;
             }
-
         }
 
     </style>
-
 </head>
 
 <body>
 
 <div class="container">
 
-    <!-- =================================== -->
-    <!-- LEFT SIDE: EDUCATION AND EXPERIENCE -->
-    <!-- =================================== -->
+    <!-- HEADER -->
 
-    <aside class="sidebar">
-
+    <header class="header">
         <h1>Bharghavi Suresh Babu</h1>
-
         <h2>Digital Design Engineer</h2>
+    </header>
 
+
+    <!-- EDUCATION AND EXPERIENCE SIDE BY SIDE -->
+
+    <div class="details">
 
         <!-- EDUCATION -->
 
-        <div class="details">
+        <section class="details-section">
 
             <h2 class="details-heading">Education</h2>
-
-            <!-- ONE CARD FOR BOTH UNIVERSITIES -->
 
             <div class="details-item">
 
@@ -221,9 +204,7 @@
 
                 <hr>
 
-                <h3>
-                    Visvesvaraya Technological University
-                </h3>
+                <h3>Visvesvaraya Technological University</h3>
 
                 <p>
                     Bachelor of Engineering in
@@ -237,12 +218,14 @@
 
             </div>
 
+        </section>
 
-            <!-- EXPERIENCE -->
+
+        <!-- EXPERIENCE -->
+
+        <section class="details-section">
 
             <h2 class="details-heading">Experience</h2>
-
-            <!-- ONE EXPERIENCE CARD -->
 
             <div class="details-item">
 
@@ -278,62 +261,55 @@
 
             </div>
 
+        </section>
+
+    </div>
+
+
+    <!-- PROJECTS BELOW EDUCATION AND EXPERIENCE -->
+
+    <h1 class="projects-heading">Projects</h1>
+
+
+    <!-- RTL PROJECTS -->
+
+    <section class="project-category" id="rtl">
+
+        <h2>RTL Projects</h2>
+
+        <div class="project-placeholder">
+            Add your RTL design projects here.
         </div>
 
-    </aside>
+    </section>
 
 
-    <!-- =================================== -->
-    <!-- RIGHT SIDE: PROJECT HEADINGS       -->
-    <!-- =================================== -->
+    <!-- DESIGN VERIFICATION PROJECTS -->
 
-    <main class="main-content">
+    <section class="project-category" id="verification">
 
+        <h2>Design Verification Projects</h2>
 
-        <!-- RTL PROJECTS -->
+        <div class="project-placeholder">
+            Add your design verification projects here.
+        </div>
 
-        <section class="project-category" id="rtl">
-
-            <h2>RTL Projects</h2>
-
-            <div class="project-placeholder">
-                Add your RTL design projects here.
-            </div>
-
-        </section>
+    </section>
 
 
-        <!-- DESIGN VERIFICATION PROJECTS -->
+    <!-- COMPUTER ORGANIZATION PROJECTS -->
 
-        <section class="project-category" id="verification">
+    <section class="project-category" id="computer">
 
-            <h2>Design Verification Projects</h2>
+        <h2>Computer Organization Projects</h2>
 
-            <div class="project-placeholder">
-                Add your design verification projects here.
-            </div>
+        <div class="project-placeholder">
+            Add your computer organization projects here.
+        </div>
 
-        </section>
-
-
-        <!-- COMPUTER ORGANIZATION PROJECTS -->
-
-        <section class="project-category" id="computer">
-
-            <h2>Computer Organization Projects</h2>
-
-            <div class="project-placeholder">
-                Add your computer organization projects here.
-            </div>
-
-        </section>
-
-
-    </main>
+    </section>
 
 </div>
 
 </body>
-
 </html>
-
