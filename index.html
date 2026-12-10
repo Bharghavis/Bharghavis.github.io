@@ -10,6 +10,8 @@
 
     <style>
 
+        /* GENERAL STYLING */
+
         * {
             margin: 0;
             padding: 0;
@@ -33,6 +35,7 @@
             padding: 35px 45px;
         }
 
+
         /* HEADER */
 
         .header h1 {
@@ -46,7 +49,8 @@
             margin-bottom: 25px;
         }
 
-        /* SMALL EDUCATION AND EXPERIENCE CARDS */
+
+        /* EDUCATION AND EXPERIENCE */
 
         .details {
             display: grid;
@@ -109,42 +113,57 @@
             margin: 8px 0;
         }
 
+
         /* PROJECTS MAIN HEADING */
 
         .projects-heading {
             color: #38bdf8;
             font-size: 28px;
+            text-align: center;
             border-bottom: 2px solid #334155;
             padding-bottom: 10px;
             margin-bottom: 25px;
         }
 
-        /* THREE DIFFERENT PROJECT SECTIONS */
+
+        /* PROJECT PLACARDS CONTAINER */
+
+        .project-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+
+        /* INDIVIDUAL PROJECT PLACARDS */
 
         .project-category {
             background: #1e293b;
             border: 1px solid #334155;
-            border-radius: 9px;
-            padding: 20px 22px;
-            margin-bottom: 20px;
-            scroll-margin-top: 25px;
+            border-radius: 10px;
+            padding: 25px 20px;
+            min-height: 220px;
             transition: 0.3s;
+            scroll-margin-top: 25px;
         }
 
         .project-category:hover {
             border-color: #38bdf8;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(56, 189, 248, 0.10);
         }
 
         .project-category h2 {
             color: #38bdf8;
-            font-size: 19px;
-            margin-bottom: 8px;
+            font-size: 18px;
+            margin-bottom: 12px;
         }
 
         .project-placeholder {
             color: #cbd5e1;
             font-size: 13px;
         }
+
 
         /* MOBILE RESPONSIVENESS */
 
@@ -155,6 +174,10 @@
             }
 
             .details {
+                grid-template-columns: 1fr;
+            }
+
+            .project-container {
                 grid-template-columns: 1fr;
             }
 
@@ -172,21 +195,28 @@
 
 </head>
 
+
 <body>
 
 <div class="container">
 
+
     <!-- HEADER -->
 
     <header class="header">
+
         <h1>Bharghavi Suresh Babu</h1>
+
         <h2>Digital Design Engineer</h2>
+
     </header>
+
 
 
     <!-- EDUCATION AND EXPERIENCE -->
 
     <div class="details">
+
 
         <!-- EDUCATION -->
 
@@ -215,7 +245,9 @@
 
                 <hr>
 
-                <h3>Visvesvaraya Technological University</h3>
+                <h3>
+                    Visvesvaraya Technological University
+                </h3>
 
                 <p>
                     Bachelor of Engineering in
@@ -232,6 +264,7 @@
         </section>
 
 
+
         <!-- EXPERIENCE -->
 
         <section class="details-section">
@@ -240,9 +273,14 @@
 
             <div class="details-item">
 
-                <h3>Siemens Technology and Services Private Limited</h3>
+                <h3>
+                    Siemens Technology and Services
+                    Private Limited
+                </h3>
 
-                <p><strong>Technical Intern</strong></p>
+                <p>
+                    <strong>Technical Intern</strong>
+                </p>
 
                 <p class="date">
                     Bangalore, India |
@@ -269,53 +307,76 @@
 
         </section>
 
+
     </div>
 
 
-    <!-- PROJECTS -->
 
-    <h1 class="projects-heading">Projects</h1>
+    <!-- PROJECTS HEADING -->
 
-
-    <!-- SECTION 1 -->
-
-    <section class="project-category" id="rtl">
-
-        <h2>RTL Projects</h2>
-
-        <div class="project-placeholder">
-            Add your RTL design projects here.
-        </div>
-
-    </section>
+    <h1 class="projects-heading">
+        Projects
+    </h1>
 
 
-    <!-- SECTION 2 -->
 
-    <section class="project-category" id="verification">
+    <!-- THREE PROJECT PLACARDS -->
 
-        <h2>Design Verification Projects</h2>
-
-        <div class="project-placeholder">
-            Add your design verification projects here.
-        </div>
-
-    </section>
+    <div class="project-container">
 
 
-    <!-- SECTION 3 -->
+        <!-- RTL PROJECTS -->
 
-    <section class="project-category" id="computer">
+        <section class="project-category" id="rtl">
 
-        <h2>Computer Organization Projects</h2>
+            <h2>RTL Projects</h2>
 
-        <div class="project-placeholder">
-            Add your computer organization projects here.
-        </div>
+            <div class="project-placeholder">
 
-    </section>
+                Add your RTL design projects here.
+
+            </div>
+
+        </section>
+
+
+
+        <!-- DESIGN VERIFICATION PROJECTS -->
+
+        <section class="project-category" id="verification">
+
+            <h2>Design Verification Projects</h2>
+
+            <div class="project-placeholder">
+
+                Add your design verification projects here.
+
+            </div>
+
+        </section>
+
+
+
+        <!-- COMPUTER ORGANIZATION PROJECTS -->
+
+        <section class="project-category" id="computer">
+
+            <h2>Computer Organization Projects</h2>
+
+            <div class="project-placeholder">
+
+                Add your computer organization projects here.
+
+            </div>
+
+        </section>
+
+
+    </div>
+
 
 </div>
 
 </body>
+
 </html>
